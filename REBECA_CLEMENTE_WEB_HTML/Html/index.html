@@ -1,0 +1,351 @@
+<!doctype html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<title>Plantas de Jardín</title>
+
+<style>
+
+body {
+    background-color:#E6FFF6;
+    font-family:Verdana, Geneva, sans-serif;
+    margin:0;
+}
+
+/* CABECERA */
+#cabecera {
+    width:100%;
+    height:200px;
+    background-color:#A8E6CF;
+    position:relative;
+}
+
+#titulo_cabecera {
+    width:600px;
+    height:80px;
+    position:absolute;
+    top:60px;
+    margin-left:calc(50% - 300px);
+    background-color:rgba(255,255,255,0.6);
+    box-shadow:5px 5px 20px #5FAF9A;
+    border-radius:20px;
+}
+
+#titulo_cabecera h1 {
+    text-align:center;
+    line-height:80px;
+    margin:0;
+    color:#2F5D50;
+}
+
+/* IMAGEN */
+#imagen_principal {
+    width:100%;
+    height:auto;
+}
+
+#imagen_principal img {
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+/* TEXTO PRINCIPAL */
+#conceptos {
+    width:80%;
+    margin-left:10%;
+    margin-top:5%;
+    margin-bottom:5%;
+    background-color:white;
+    padding:5%;
+    box-sizing:border-box;
+    box-shadow:5px 5px 20px #BFDAD3;
+    border-radius:20px;
+}
+
+#conceptos h1 {
+    text-align:center;
+    font-size:4vw;
+    margin-bottom:2%;
+    color:#2F5D50;
+}
+
+#conceptos h2 {
+    text-align:center;
+    font-size:2.5vw;
+    font-weight:normal;
+    margin-bottom:4%;
+    color:#4F7F72;
+}
+
+#conceptos p {
+    text-align:justify;
+    font-size:2vw;
+    line-height:1.6;
+    color:#333;
+}
+
+/* CAJAS*/
+#cajas_clima {
+    width:90%;
+    margin-left:5%;
+    margin-bottom:5%;
+    overflow: hidden;
+}
+
+.caja_clima {
+    width:30%;
+    float:left;
+    margin:1.66%;
+    background-color:white;
+    box-sizing:border-box;
+    transition:0.4s;
+}
+
+/* IMAGENES DE CAJA */
+.caja_img img {
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+/* TEXTO */
+.caja_texto {
+    text-align:center;
+    padding:5%;
+}
+
+.caja_texto a {
+    text-decoration:none;
+    font-size:2vw;
+    display:block;
+}
+
+/* DOBLE BORDE */
+.caja_seco,
+.caja_humedo,
+.caja_mixto {
+    box-shadow:4px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.caja_seco { border:6px double #FF9F1C; }
+.caja_humedo { border:4px double #2EC4F1; }
+.caja_mixto { border:4px double #9B5DE5; }
+
+/* COLOR TEXTO */
+.caja_seco a { color:#FF9F1C; }
+.caja_humedo a { color:#2EC4F1; }
+.caja_mixto a { color:#9B5DE5; }
+
+/* HOVER */
+.caja_clima:hover {
+    filter:brightness(85%);
+    box-shadow:6px 6px 25px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
+}
+/* SUBRAYAR EL TEXTO */
+.caja_texto a:hover {
+    text-decoration: underline;
+}
+
+/* CUIDADO DE PLANTAS */
+#cuidado_plantas {
+    width:80%;
+    margin-left:10%;
+    margin-top:5%;
+    margin-bottom:5%;
+    background-color:white;
+    padding:5%;
+    box-sizing:border-box;
+    box-shadow:5px 5px 20px #BFDAD3;
+    border-radius:20px;
+}
+
+#cuidado_plantas h1 {
+    text-align:center;
+    font-size:5vw;
+    margin-bottom:2%;
+    color:#2F5D50;
+}
+
+#cuidado_plantas h2 {
+    text-align:center;
+    font-size:3vw;
+    font-weight:normal;
+    margin-bottom:4%;
+    color:#4F7F72;
+}
+
+#cuidado_plantas p {
+    text-align:justify;
+    font-size:2vw;
+    line-height:1.6;
+    color:#333;
+}
+/* VIDEO */
+#video_youtube {
+    width:100%;
+    max-width:800px;
+    margin:0 auto;
+}
+
+#video_youtube iframe {
+    width:100%;
+    height:calc(100vw * 9 / 16);
+    max-height:450px;
+    border:none;
+    display:block;
+}
+/* PIE DE PÁGINA */
+#pie_pagina {
+    width:100%;
+    background-color:#A8E6CF;
+    color:#2F5D50;
+    text-align:center;
+    padding:3% 5%;
+    box-sizing:border-box;
+    margin-top:5%;
+    border-top:0.5vw solid #2F5D50;
+}
+
+#pie_pagina h2 {
+    font-size:4vw;
+    margin-bottom:1%;
+}
+
+#pie_pagina p {
+    font-size:2.5vw;
+    margin-bottom:2%;
+}
+
+#form_sugerencia input[type="email"] {
+    padding:1%;
+    width:70%;
+    max-width:100%;
+    border:0.3vw solid #2F5D50;
+    border-radius:1vw;
+    margin-bottom:2%;
+    box-sizing:border-box;
+}
+
+#form_sugerencia button {
+    padding:1% 3%;
+    font-size:2.5vw;
+    background-color:#2F5D50;
+    color:white;
+    border:none;
+    border-radius:1vw;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#form_sugerencia button:hover {
+    background-color:#1F4035;
+}
+
+#form_sugerencia {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:1%;
+}
+
+</style>
+
+</head>
+
+<body>
+<div id="cabecera">
+    <div id="titulo_cabecera">
+        <h1>Plantas de Jardín</h1>
+    </div>
+</div>
+
+<div id="imagen_principal">
+    <img src="imagenes/plantasjardin.jpeg" alt="Plantas de jardín">
+</div>
+
+<div id="conceptos">
+    
+    <h1>Conceptos básicos</h1>
+    <h2>Cuidar las plantas es cuidar la vida de nuestro jardín</h2>
+    
+    <p>
+        Las plantas de jardín necesitan una serie de cuidados básicos para crecer
+        sanas y fuertes. Factores como la luz, el riego, el tipo de suelo y la poda
+        son fundamentales para su correcto desarrollo. Conocer estos conceptos
+        permite mantener un jardín equilibrado y lleno de vida durante todo el año.
+    </p>
+
+</div>
+
+<div id="cajas_clima">
+
+    <div class="caja_clima caja_seco">
+        <div class="caja_img">
+            <img src="imagenes/seco.jpeg" alt="Plantas de clima seco">
+        </div>
+        <div class="caja_texto">
+            <a href="clima_seco.html">Plantas de clima seco</a>
+        </div>
+    </div>
+
+    <div class="caja_clima caja_humedo">
+        <div class="caja_img">
+            <img src="imagenes/humedo.jpg" alt="Plantas de clima húmedo">
+        </div>
+        <div class="caja_texto">
+            <a href="clima_humedo.html">Plantas de clima húmedo</a>
+        </div>
+    </div>
+
+    <div class="caja_clima caja_mixto">
+        <div class="caja_img">
+            <img src="imagenes/mixto.png" alt="Plantas de clima mixto">
+        </div>
+        <div class="caja_texto">
+            <a href="clima_mixto.html">Plantas de clima mixto</a>
+        </div>
+    </div>
+
+    <div style="clear:both"></div>
+
+    <div id="cuidado_plantas">
+
+    <h1>Cómo cuidar tus plantas</h1>
+    <h2>Aprende a mantener tu jardín saludable y lleno de vida</h2>
+
+    <p>
+        Cada planta tiene necesidades específicas según su tipo y clima. 
+        Aprender a regarlas correctamente, elegir la ubicación adecuada 
+        y proporcionar los nutrientes necesarios ayudará a que crezcan 
+        fuertes y bonitas. En esta sección encontrarás consejos prácticos 
+        para mantener tu jardín en perfecto estado.
+    </p>
+    </div>
+
+   <div id="video_youtube">
+    <iframe src="https://www.youtube.com/embed/ET7Jix77njE" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+    </iframe>
+    </div>
+
+   <div id="pie_pagina">
+    <h2>¡Tu opinión nos importa!</h2>
+    <p>Si tienes alguna sugerencia sobre nuestra web o consejos de jardinería, déjanos tu correo:</p>
+
+    <form id="form_sugerencia">
+        <input type="email" placeholder="Tu correo electrónico" required>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p>&copy; 2026 Plantas de Jardín. Todos los derechos reservados.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
